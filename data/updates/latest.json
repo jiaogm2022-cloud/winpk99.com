@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T07:04:45.584Z",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:52:45.433Z",
   "sources": [
     "PokerNews",
     "Upswing Poker",
@@ -22,6 +22,38 @@
     "Reddit r/poker: HTTP 404"
   ],
   "items": [
+    {
+      "id": "79198764642f0e75",
+      "title": "Las Vegas Poker Rooms Limit Cell Phone Use Amid Cheating Allegations",
+      "original_title": "Las Vegas Poker Rooms Limit Cell Phone Use Amid Cheating Allegations",
+      "translated_title_zh": "Las Vegas安全观察：作弊、账号和异常协作风险",
+      "title_zh": "Las Vegas风险识别提醒",
+      "source": "PokerNews",
+      "url": "https://www.pokernews.com/news/2026/11/las-vegas-poker-rooms-ban-items-on-table-52915.htm",
+      "category": "风险提醒",
+      "summary_zh": "今日风险提醒：Las Vegas适合转成风险清单，重点看规则透明度、资金边界和异常行为。",
+      "body_zh": [
+        "英文来源整理：Las Vegas安全观察：作弊、账号和异常协作风险。Las Vegas适合转成风险清单，重点看规则透明度、资金边界和异常行为。这里不是搬运全文，而是把英文标题和摘要转成适合中文玩家阅读的站内编辑稿，保留主题，重新组织成学习、复盘和风险判断。",
+        "风险背景：风险新闻最值得看的部分，是它暴露了哪些信任环节：平台权限、账号安全、资金托管、异常协作、出金流程和事后追责。",
+        "风险提醒类内容的价值，是把模糊的不安变成可以提前确认的问题。Las Vegas如果只被当成故事，很快就过去；如果被写成入场前检查清单，就能减少很多后续争议。",
+        "第一项看规则：盲注、抽水、重买、离场、结算、争议处理是否提前说明。凡是需要事后解释的规则，都有变成纠纷的可能。",
+        "第二项看资金：资金交给谁、何时结算、是否允许欠账、是否有第三方担保、是否能留下记录。越是口头承诺，越要谨慎。",
+        "第三项看环境：是否有人施压加码、是否有人替别人做决定、是否存在异常默契、是否拒绝公开规则。任何一个信号出现，都应该降低投入或直接离开。",
+        "执行建议：把这类内容转成检查清单：平台是否公开规则，资金是否可追溯，争议是否有处理流程，账号工具边界是否明确，异常局面是否能及时离开。",
+        "常见误区：风险内容不是为了制造恐慌，而是提醒玩家不要把信任建立在口头承诺上。越是熟人介绍，越要把边界写明白。",
+        "边界提醒：本站只做规则学习、策略复盘、风险识别和理性娱乐资料，不组织牌局，不做赌博导流，也不处理充值、提现或代打。",
+        "实用清单：进场前问规则，坐下前定买入，游戏中记录异常，结算时核对明细，离场后保留沟通记录。不要等问题发生后才开始补证据。",
+        "延伸阅读建议：查看避坑指南和线上安全栏目，把风险识别拆成线下局、线上平台、私人俱乐部、账号工具和资金结算几个专题。",
+        "站内使用方式：如果你是新手，先把这篇当成问题清单；如果你已经有固定牌局，就把它和自己的最近 3 手关键牌对照；如果你负责内容选题，则可以把它拆成后续专题、术语页和会员资料库模板。",
+        "本站边界：所有内容只用于规则学习、策略复盘、风险识别和理性娱乐资料整理；不组织牌局，不提供充值、提现、代打、带局或任何赌博导流服务。"
+      ],
+      "why_it_matters": "帮助读者先识别局面和资金风险，再决定是否继续投入时间或资金。",
+      "related_page": "offline-game-risk.html",
+      "published_at": "2026-11-29T22:26:00.000Z",
+      "collected_at": "2026-11-30T07:52:44.103Z",
+      "score": 11,
+      "content_type": "longform"
+    },
     {
       "id": "35bcf2ffb657a198",
       "title": "Chapter 4 Ep. 46 Thanksgiving Technical Difficulties",
@@ -50,7 +82,7 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-29T04:12:39.000Z",
-      "collected_at": "2026-11-29T07:04:44.733Z",
+      "collected_at": "2026-11-30T07:52:45.285Z",
       "score": 11,
       "content_type": "longform"
     },
@@ -81,7 +113,7 @@
       "why_it_matters": "可以作为公开导读，引导读者进入实战策略和会员资料库。",
       "related_page": "strategy.html",
       "published_at": "2026-11-27T15:08:55.000Z",
-      "collected_at": "2026-11-29T07:04:43.796Z",
+      "collected_at": "2026-11-30T07:52:44.109Z",
       "score": 11,
       "content_type": "longform"
     },
@@ -112,7 +144,7 @@
       "why_it_matters": "可以作为公开导读，引导读者进入实战策略和会员资料库。",
       "related_page": "strategy.html",
       "published_at": "2026-11-27T12:34:18.000Z",
-      "collected_at": "2026-11-29T07:04:43.603Z",
+      "collected_at": "2026-11-30T07:52:43.983Z",
       "score": 11,
       "content_type": "longform"
     },
@@ -144,7 +176,7 @@
       "why_it_matters": "适合引导到资金管理和止损模板，强化长期复盘习惯。",
       "related_page": "bankroll-management.html",
       "published_at": "2026-11-27T12:17:55.000Z",
-      "collected_at": "2026-11-29T07:04:43.560Z",
+      "collected_at": "2026-11-30T07:52:44.104Z",
       "score": 11,
       "content_type": "longform"
     },
@@ -176,7 +208,7 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-27T10:45:00.000Z",
-      "collected_at": "2026-11-29T07:04:43.560Z",
+      "collected_at": "2026-11-30T07:52:44.104Z",
       "score": 11,
       "content_type": "longform"
     },
@@ -208,7 +240,7 @@
       "why_it_matters": "帮助读者先识别局面和资金风险，再决定是否继续投入时间或资金。",
       "related_page": "offline-game-risk.html",
       "published_at": "2026-11-27T08:54:27.000Z",
-      "collected_at": "2026-11-29T07:04:43.603Z",
+      "collected_at": "2026-11-30T07:52:43.983Z",
       "score": 11,
       "content_type": "longform"
     },
@@ -240,8 +272,8 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-27T04:24:04.000Z",
-      "collected_at": "2026-11-29T07:04:43.796Z",
-      "score": 11,
+      "collected_at": "2026-11-30T07:52:44.109Z",
+      "score": 9,
       "content_type": "longform"
     },
     {
@@ -272,8 +304,8 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-27T03:30:00.000Z",
-      "collected_at": "2026-11-29T07:04:43.561Z",
-      "score": 11,
+      "collected_at": "2026-11-30T07:52:44.104Z",
+      "score": 9,
       "content_type": "longform"
     },
     {
@@ -304,8 +336,8 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-26T23:05:24.000Z",
-      "collected_at": "2026-11-29T07:04:45.515Z",
-      "score": 11,
+      "collected_at": "2026-11-30T07:52:45.091Z",
+      "score": 9,
       "content_type": "longform"
     },
     {
@@ -321,24 +353,14 @@
       "body_zh": [
         "英文来源整理：受监管线上娱乐场趋势：扑克玩家需要关注合规、资金和平台边界。这条内容适合转成风险清单，重点看规则透明度、资金边界和异常行为。这里不是搬运全文，而是把英文标题和摘要转成适合中文玩家阅读的站内编辑稿，保留主题，重新组织成学习、复盘和风险判断。",
         "风险背景：第一次进入赌场或陌生牌局时，玩家最容易被环境节奏带走：筹码、座位、规则、服务人员提示和其他玩家动作同时出现，如果没有提前准备，很容易把注意力放在输赢上，而忽略真正该确认的边界。",
-        "风险提醒类内容的价值，是把模糊的不安变成可以提前确认的问题。这条扑克内容如果只被当成故事，很快就过去；如果被写成入场前检查清单，就能减少很多后续争议。",
-        "第一项看规则：盲注、抽水、重买、离场、结算、争议处理是否提前说明。凡是需要事后解释的规则，都有变成纠纷的可能。",
-        "第二项看资金：资金交给谁、何时结算、是否允许欠账、是否有第三方担保、是否能留下记录。越是口头承诺，越要谨慎。",
-        "第三项看环境：是否有人施压加码、是否有人替别人做决定、是否存在异常默契、是否拒绝公开规则。任何一个信号出现，都应该降低投入或直接离开。",
-        "执行建议：更稳妥的做法，是先把买入、离场时间、是否接受重买、桌上礼仪和结算方式写清楚。新手可以少打几手，多观察按钮位移动、盲注变化、摊牌顺序和发牌员处理争议的方式。",
-        "常见误区：最常见的错误，是把“不好意思问”当成礼貌。德州扑克里，规则不清、筹码不清、口头承诺不清，后面都会变成成本。",
-        "边界提醒：本站只做规则学习、策略复盘、风险识别和理性娱乐资料，不组织牌局，不做赌博导流，也不处理充值、提现或代打。",
-        "实用清单：进场前问规则，坐下前定买入，游戏中记录异常，结算时核对明细，离场后保留沟通记录。不要等问题发生后才开始补证据。",
-        "延伸阅读建议：查看避坑指南和线上安全栏目，把风险识别拆成线下局、线上平台、私人俱乐部、账号工具和资金结算几个专题。",
-        "站内使用方式：如果你是新手，先把这篇当成问题清单；如果你已经有固定牌局，就把它和自己的最近 3 手关键牌对照；如果你负责内容选题，则可以把它拆成后续专题、术语页和会员资料库模板。",
-        "本站边界：所有内容只用于规则学习、策略复盘、风险识别和理性娱乐资料整理；不组织牌局，不提供充值、提现、代打、带局或任何赌博导流服务。"
+        "风险提醒类内容的价值，是把模糊的不安变成可以提前确认的问题。这条扑克内容如果只被当成故事，很快就过去；如果被写成入场前检查清单，就能减少很多后续争议。"
       ],
       "why_it_matters": "帮助读者先识别局面和资金风险，再决定是否继续投入时间或资金。",
       "related_page": "offline-game-risk.html",
       "published_at": "2026-11-26T16:17:38.000Z",
-      "collected_at": "2026-11-29T07:04:43.603Z",
-      "score": 11,
-      "content_type": "longform"
+      "collected_at": "2026-11-30T07:52:43.983Z",
+      "score": 9,
+      "content_type": "brief"
     },
     {
       "id": "5ba41409a7ca4480",
@@ -358,8 +380,8 @@
       "why_it_matters": "可以作为公开导读，引导读者进入实战策略和会员资料库。",
       "related_page": "strategy.html",
       "published_at": "2026-11-26T16:00:00.000Z",
-      "collected_at": "2026-11-29T07:04:43.561Z",
-      "score": 11,
+      "collected_at": "2026-11-30T07:52:44.104Z",
+      "score": 9,
       "content_type": "brief"
     },
     {
@@ -380,8 +402,8 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-26T15:00:00.000Z",
-      "collected_at": "2026-11-29T07:04:43.561Z",
-      "score": 11,
+      "collected_at": "2026-11-30T07:52:44.104Z",
+      "score": 9,
       "content_type": "brief"
     },
     {
@@ -402,8 +424,8 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-26T14:59:00.000Z",
-      "collected_at": "2026-11-29T07:04:43.561Z",
-      "score": 11,
+      "collected_at": "2026-11-30T07:52:44.104Z",
+      "score": 9,
       "content_type": "brief"
     },
     {
@@ -424,8 +446,8 @@
       "why_it_matters": "帮助读者先识别局面和资金风险，再决定是否继续投入时间或资金。",
       "related_page": "offline-game-risk.html",
       "published_at": "2026-11-26T14:03:43.000Z",
-      "collected_at": "2026-11-29T07:04:43.553Z",
-      "score": 11,
+      "collected_at": "2026-11-30T07:52:43.907Z",
+      "score": 9,
       "content_type": "brief"
     },
     {
@@ -446,29 +468,7 @@
       "why_it_matters": "可以作为公开导读，引导读者进入实战策略和会员资料库。",
       "related_page": "strategy.html",
       "published_at": "2026-11-26T11:15:00.000Z",
-      "collected_at": "2026-11-29T07:04:43.561Z",
-      "score": 11,
-      "content_type": "brief"
-    },
-    {
-      "id": "54bc7c3e4784f1d6",
-      "title": "Ramin Hajiyev Hauls Third Triton Trophy and $2.8M After Steamrolling Final Table of $150K Trition Anniversary Special",
-      "original_title": "Ramin Hajiyev Hauls Third Triton Trophy and $2.8M After Steamrolling Final Table of $150K Trition Anniversary Special",
-      "translated_title_zh": "Triton英文资讯中文整理",
-      "title_zh": "Triton决赛桌动态",
-      "source": "PokerNews",
-      "url": "https://www.pokernews.com/news/2026/11/ramin-hajiyev-wins-triton-poker-event-52903.htm",
-      "category": "赛事新闻",
-      "summary_zh": "今日赛事动态：近期扑克赛事出现新的赛况变化，适合用来保持行业关注，也可以观察职业牌手在高压阶段的决策方式。",
-      "body_zh": [
-        "英文来源整理：Triton英文资讯中文整理。近期扑克赛事出现新的赛况变化，适合用来保持行业关注，也可以观察职业牌手在高压阶段的决策方式。这里不是搬运全文，而是把英文标题和摘要转成适合中文玩家阅读的站内编辑稿，保留主题，重新组织成学习、复盘和风险判断。",
-        "赛事背景：大型赛事新闻的价值，不只是知道谁夺冠或谁进了决赛桌，而是观察筹码压力、奖金阶梯、桌上形象和阶段目标如何改变一手牌的真实价值。",
-        "这类新闻表面上是结果更新，深一层看是决策压力的样本库。Triton涉及的不是单纯谁赢谁输，而是玩家在不同筹码深度、不同奖金压力、不同桌上形象下如何选择保守、施压或等待。"
-      ],
-      "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
-      "related_page": "strategy.html",
-      "published_at": "2026-11-26T06:38:00.000Z",
-      "collected_at": "2026-11-29T07:04:43.561Z",
+      "collected_at": "2026-11-30T07:52:44.104Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -490,7 +490,7 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-25T23:25:03.000Z",
-      "collected_at": "2026-11-29T07:04:45.515Z",
+      "collected_at": "2026-11-30T07:52:45.091Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -512,7 +512,7 @@
       "why_it_matters": "适合引导到资金管理和止损模板，强化长期复盘习惯。",
       "related_page": "bankroll-management.html",
       "published_at": "2026-11-25T17:28:20.000Z",
-      "collected_at": "2026-11-29T07:04:44.974Z",
+      "collected_at": "2026-11-30T07:52:45.427Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -534,7 +534,7 @@
       "why_it_matters": "适合引导到资金管理和止损模板，强化长期复盘习惯。",
       "related_page": "bankroll-management.html",
       "published_at": "2026-11-25T11:09:32.000Z",
-      "collected_at": "2026-11-29T07:04:43.603Z",
+      "collected_at": "2026-11-30T07:52:43.984Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -556,7 +556,7 @@
       "why_it_matters": "适合引导到资金管理和止损模板，强化长期复盘习惯。",
       "related_page": "bankroll-management.html",
       "published_at": "2026-11-25T03:32:09.000Z",
-      "collected_at": "2026-11-29T07:04:43.797Z",
+      "collected_at": "2026-11-30T07:52:44.109Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -578,7 +578,7 @@
       "why_it_matters": "帮助读者先识别局面和资金风险，再决定是否继续投入时间或资金。",
       "related_page": "offline-game-risk.html",
       "published_at": "2026-11-24T22:29:31.000Z",
-      "collected_at": "2026-11-29T07:04:45.516Z",
+      "collected_at": "2026-11-30T07:52:45.092Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -600,7 +600,7 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-22T18:28:11.000Z",
-      "collected_at": "2026-11-29T07:04:43.603Z",
+      "collected_at": "2026-11-30T07:52:43.984Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -622,7 +622,7 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-22T14:03:47.000Z",
-      "collected_at": "2026-11-29T07:04:43.554Z",
+      "collected_at": "2026-11-30T07:52:43.908Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -644,7 +644,7 @@
       "why_it_matters": "保持网站每日活跃，也能承接德州扑克赛事搜索流量。",
       "related_page": "strategy.html",
       "published_at": "2026-11-20T14:04:00.000Z",
-      "collected_at": "2026-11-29T07:04:43.555Z",
+      "collected_at": "2026-11-30T07:52:43.908Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -666,7 +666,7 @@
       "why_it_matters": "帮助读者先识别局面和资金风险，再决定是否继续投入时间或资金。",
       "related_page": "offline-game-risk.html",
       "published_at": "2026-11-19T16:33:47.000Z",
-      "collected_at": "2026-11-29T07:04:44.734Z",
+      "collected_at": "2026-11-30T07:52:45.286Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -688,7 +688,7 @@
       "why_it_matters": "可以作为公开导读，引导读者进入实战策略和会员资料库。",
       "related_page": "strategy.html",
       "published_at": "2026-11-19T15:50:21.000Z",
-      "collected_at": "2026-11-29T07:04:44.325Z",
+      "collected_at": "2026-11-30T07:52:44.546Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -710,7 +710,7 @@
       "why_it_matters": "适合引导到资金管理和止损模板，强化长期复盘习惯。",
       "related_page": "bankroll-management.html",
       "published_at": "2026-11-18T14:04:38.000Z",
-      "collected_at": "2026-11-29T07:04:43.556Z",
+      "collected_at": "2026-11-30T07:52:43.909Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -732,7 +732,7 @@
       "why_it_matters": "适合引导到资金管理和止损模板，强化长期复盘习惯。",
       "related_page": "bankroll-management.html",
       "published_at": "2026-11-18T06:22:40.000Z",
-      "collected_at": "2026-11-29T07:04:44.734Z",
+      "collected_at": "2026-11-30T07:52:45.286Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -754,7 +754,7 @@
       "why_it_matters": "可以作为公开导读，引导读者进入实战策略和会员资料库。",
       "related_page": "strategy.html",
       "published_at": "2026-11-09T16:42:07.000Z",
-      "collected_at": "2026-11-29T07:04:43.898Z",
+      "collected_at": "2026-11-30T07:52:44.170Z",
       "score": 9,
       "content_type": "brief"
     },
@@ -776,7 +776,7 @@
       "why_it_matters": "可以作为公开导读，引导读者进入实战策略和会员资料库。",
       "related_page": "strategy.html",
       "published_at": "2026-11-05T23:15:31.000Z",
-      "collected_at": "2026-11-29T07:04:45.516Z",
+      "collected_at": "2026-11-30T07:52:45.092Z",
       "score": 9,
       "content_type": "brief"
     }
